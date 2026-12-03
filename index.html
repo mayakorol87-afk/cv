@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ebe6dc">
+  <title>Maiia Korol — CV</title>
+  <link rel="preload" href="media/cover/maiia.webp" as="image">
+  <link rel="stylesheet" href="cover.css">
+  <!-- copy: the CV text, verbatim (cv-data.js + the original work-experience data file) -->
+  <script defer src="cv-data.js"></script>
+  <script defer src="data/work-experience-data.js"></script>
+  <script defer src="data/lunemora-films.js"></script>
+  <script defer src="data/about-photos.js"></script>
+  <script defer src="media.js"></script>
+  <script defer src="sections.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="is-booting">
+  <a class="skip-link" href="#cover" id="skip-link">Перейти до змісту</a>
+
+  <!-- the cover: a living magazine cover, the CV's front page -->
+  <main class="cover" id="cv-cover" aria-labelledby="cv-title" tabindex="-1" hidden></main>
+
+  <!-- the spreads behind it -->
+  <div id="sections"></div>
+
+  <div class="fx" id="fx" aria-hidden="true"></div>
+
+  <button type="button" class="hud" id="motion-btn" aria-pressed="true">motion <span class="hud-state">on</span></button>
+  <div class="grain" aria-hidden="true"></div>
+  <div id="viewer-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
